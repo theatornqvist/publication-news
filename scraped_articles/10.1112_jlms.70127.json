@@ -1,0 +1,28 @@
+{
+  "id": "10.1112_jlms.70127",
+  "doi": "10.1112/jlms.70127",
+  "publisher": "Unknown",
+  "sourceUrl": "https://www.101112.com/article/jlms.70127",
+  "scrapedDate": "2025-08-11T15:18:53.048144",
+  "rawDataFile": "scraped_articles/raw/10.1112_jlms.70127_raw.json.gz",
+  "metadata": {
+    "detectedTitle": "Title not found",
+    "authors": null,
+    "journal": null,
+    "publicationDate": null,
+    "doi": null,
+    "keywords": null,
+    "abstract": null
+  },
+  "content": {
+    "originalText": "101112.com\när parkerad kostnadsfritt med GoDaddy.com\nSkaffa den här domänen\nYOUR CHOICES REGARDING COOKIES ON THIS SITE\nVälj om den här webbplatsen får använda cookies eller liknande teknik som webbsignaler, bildpunktstaggar och Flash-objekt (”cookies”) enligt beskrivningen nedan. Du kan läsa mer om hur den här webbplatsen använder cookies och liknande teknik i vår integritetspolicy som du hittar en länk till nedan. Dina val på den här webbplatsen kommer att tillämpas globalt. Det innebär att dina inställningar kommer att vara tillgängliga för andra webbplatser som konfigurerar dina val globalt. Du kan ändra dina preferenser när som helst genom länken “Cookiepreferenser” längst ned på den här webbplatsen.\nVI OCH VÅRA PARTNER (1)\nVi och\nour partners: (1)\nprocess personal data such as IP Address, Unique ID, browsing data for:  Lagra och/eller få åtkomst till information på en enhet | Personanpassad reklam.\nVissa partner begär inte ditt samtycke till att behandla dina personuppgifter utan utgår i stället från ett legitimt affärsintresse. Se en\nlista över våra partner\nför att se för vilka ändamål de anser sig ha ett legitimt intresse och hur du kan invända mot det.\nGodkänn alla\nAvböja alla\nHantera inställningar\nSekretesspolicy\nDrivs av:\nCopyright © 1999–2025 GoDaddy.com, LLC. Med ensamrätt.\nSekretesspolicy\nPreferenser för cookies\nFriskrivning: Hänvisningar till specifika företag, produkter eller tjänster på den här webbplatsen kontrolleras inte av GoDaddy.com LLC och utgör inte kontakt med eller stöd av tredjepartsannonsörer.",
+    "cleanHtml": "\n<article>\n  <header>\n    <h1>Title not found</h1>\n    <metadata>\n      <authors>None</authors>\n      <journal>None</journal>\n      <date>None</date>\n    </metadata>\n  </header>\n  <content>\n<body><div id=\"root\"><div><div><div><div><div><div>101112.com</div><div>är parkerad kostnadsfritt med GoDaddy.com</div></div><div><div id=\"getButton\"><div id=\"getButtonBox\"><a href=\"https://www.godaddy.com/domainsearch/find?key=parkweb&amp;utm_source=godaddy&amp;utm_medium=parkedpages&amp;utm_campaign=x_dom-broker_parkedpages_x_x_invest_001&amp;tmskey=dpp_dbs&amp;domainToCheck=101112.com&amp;isc=GPPTCOM&amp;itc=parkedpage_landers\" id=\"getButtonBoxLink\">Skaffa den här domänen</a></div></div></div></div></div></div><div><div id=\"consent_blackbar\">\n\n<div id=\"truste-consent-track\"> <div id=\"trustarc-info\"> <div>  </div>  <div> <a id=\"truste-repop-msg-close\">  </a> </div> </div> <div id=\"trustarc-clear-cookie-info\"> <div>  </div>  <div> <a id=\"truste-clear-cookie-msg-close\">  </a> </div> </div> <div> <div> <div> <div> <div id=\"truste-banner-header-text\"> <span>YOUR CHOICES REGARDING COOKIES ON THIS SITE</span> <div id=\"truste-banner-body-text\">                            Välj om den här webbplatsen får använda cookies eller liknande teknik som webbsignaler, bildpunktstaggar och Flash-objekt (”cookies”) enligt beskrivningen nedan. Du kan läsa mer om hur den här webbplatsen använder cookies och liknande teknik i vår integritetspolicy som du hittar en länk till nedan. Dina val på den här webbplatsen kommer att tillämpas globalt. Det innebär att dina inställningar kommer att vara tillgängliga för andra webbplatser som konfigurerar dina val globalt. Du kan ändra dina preferenser när som helst genom länken “Cookiepreferenser” längst ned på den här webbplatsen.                        </div> </div> </div> <div> <div id=\"truste-partner-header-text\"> <span>VI OCH VÅRA PARTNER (1)</span> <div id=\"truste-partner-body-text\"> <p>Vi och <a id=\"iab-partners-link\"> our partners: (1)</a> process personal data such as IP Address, Unique ID, browsing data for:  Lagra och/eller få åtkomst till information på en enhet | Personanpassad reklam.</p> <p>Vissa partner begär inte ditt samtycke till att behandla dina personuppgifter utan utgår i stället från ett legitimt affärsintresse. Se en <a id=\"iab-second-partners-link\">lista över våra partner</a> för att se för vilka ändamål de anser sig ha ett legitimt intresse och hur du kan invända mot det.</p> </div> </div> </div> </div> </div>  </div> <div> <a href=\"https://www.godaddy.com/agreements/showdoc?pageid=PRIVACY\" id=\"truste-privacy-button\">Sekretesspolicy</a> <div> <span>Drivs av:</span> <a href=\"https://trustarc.com\" id=\"truste-powered-by\">  </a> </div> </div></div></div></div><div><div><span>Copyright © 1999–2025 GoDaddy.com, LLC. Med ensamrätt.</span><span id=\"privacy\"><a href=\"#!\">Sekretesspolicy</a></span><span id=\"teconsent\"><a id=\"icon-id08048561399022736\">Preferenser för cookies</a></span></div><p>Friskrivning: Hänvisningar till specifika företag, produkter eller tjänster på den här webbplatsen kontrolleras inte av GoDaddy.com LLC och utgör inte kontakt med eller stöd av tredjepartsannonsörer.</p></div></div></div>\n</body>\n  </content>\n</article>\n",
+    "stats": {
+      "totalCharacters": 1547,
+      "estimatedTokens": 386,
+      "htmlSize": 30043,
+      "cleanHtmlSize": 3221,
+      "language": "sv"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# Flask web framework
+Flask
+Flask-CORS
+
+# Excel file processing
+pandas
+openpyxl
+
+# Web scraping dependencies
+requests
+beautifulsoup4
+selenium
+
+# PDF processing (optional, for PDF articles)
+pdfplumber
+
+# LLM integration
+litellm
+
+# Environment variables
+python-dotenv
+
+# Utility libraries
+pathlib2
+
+# Additional dependencies that might be needed
+urllib3
+lxml
+html5lib
+reportlab 
+python-docx

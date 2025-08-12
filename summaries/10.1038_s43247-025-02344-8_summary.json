@@ -1,0 +1,45 @@
+{
+  "id": "10.1038_s43247-025-02344-8",
+  "doi": "10.1038/s43247-025-02344-8",
+  "title": "Coastal methane emissions triggered by ship passages - Communications Earth & Environment",
+  "journal": "Communications Earth & Environment",
+  "publicationDate": "2025-05-15",
+  "authors": null,
+  "summary": {
+    "text": "Forskare har upptäckt att fartygspassager i grunda kustmiljöer kan orsaka betydande utsläpp av metan, en kraftfull växthusgas, från havsbotten till atmosfären. Studien genomfördes i Neva Bay i Ryssland, där man med hjälp av avancerade gasmätare och datormodeller följde 464 fartygspassager och mätte både fartygens avgaser och metanutsläpp i deras kölvatten. Resultatet visade att nästan en tredjedel av fartygspassagerna utlöste tydliga metanutsläpp, särskilt bland stora och snabba fartyg som container- och kryssningsfartyg. Utsläppen var 10–1000 gånger högre än tidigare rapporterade nivåer för liknande kustmiljöer, och i samma storleksordning som välkända metan-hotspots. Viktigt är att dessa utsläpp inte beror på fartygens bränsle, utan på tryckförändringar och omblandning i vattnet när fartygen passerar, vilket frigör metan från havsbotten. Studien visar att dessa fartygsutlösta metanutsläpp kan öka de totala växthusgasutsläppen från fartygstrafik med över 20 % jämfört med endast avgaser. Forskarna betonar därför vikten av att ta med denna dolda utsläppskälla i framtida klimatberäkningar och inventeringar, särskilt eftersom många stora hamnar världen över ligger i liknande miljöer. Forskningen pekar också på att långsammare och mindre fartyg skulle kunna minska utsläppen, vilket kan ge dubbel miljönytta."
+  },
+  "headlines": [
+    "Fartygstrafik släpper ut mer metan än tidigare känt",
+    "Fartygs kölvatten frigör växthusgas från havsbotten",
+    "Dolda metanutsläpp kan påverka klimatmålen"
+  ],
+  "metadata": {
+    "sourceUrl": "https://www.nature.com/articles/s43247-025-02344-8",
+    "generatedDate": "2025-08-11T16:21:57.124564",
+    "generatedBy": "gpt-4.1-2025-04-14",
+    "processingMethod": "html_first",
+    "researchField": "Miljövetenskap/Klimatforskning",
+    "difficultyLevel": "beginner",
+    "readingTime": 3
+  },
+  "relevance": {
+    "societal_impact": "Studien avslöjar en hittills förbisedd källa till växthusgaser från fartygstrafik, vilket är avgörande för att förstå och minska den marina sektorns klimatpåverkan. Resultaten kan påverka både klimatpolitik och framtida regleringar för sjöfart och hamnar.",
+    "target_audience": [
+      "Allmänheten",
+      "Studenter"
+    ],
+    "news_value": 7,
+    "practical_applications": [
+      "Bättre klimatberäkningar och utsläppsinventeringar för sjöfarten",
+      "Utveckling av nya riktlinjer för fartygshastighet och storlek för att minska utsläpp"
+    ]
+  },
+  "technical": {
+    "doi": "10.1038/s43247-025-02344-8",
+    "source_url": "https://www.nature.com/articles/s43247-025-02344-8",
+    "generated_date": "2025-08-11T16:21:57.124577",
+    "llm_model": "gpt-4.1-2025-04-14",
+    "processing_method": "html_first"
+  },
+  "schemaVersion": "2.0"
+}

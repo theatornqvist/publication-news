@@ -1,0 +1,157 @@
+{
+  "reportId": "evaluation_20250811_152022",
+  "generatedDate": "2025-08-11T15:20:22.637189",
+  "articleCount": 4,
+  "evaluations": [
+    {
+      "id": "10.1039_d5cc00981b",
+      "title": "Anhydrous salts for non-corrosive aluminium battery electrolytes",
+      "doi": "10.1039/d5cc00981b",
+      "journal": "Chemical Communications",
+      "summary": "Aluminiumbatterier har länge setts som ett lovande alternativ till dagens litiumjonbatterier, men utvecklingen har hindrats av problem med elektrolyterna – de vätskor som möjliggör laddning och urladdning. De vanligaste aluminiumsalterna för batterielektrolyter, aluminiumtriflat och aluminiumbis(trifluorometansulfonyl)imid, säljs kommersiellt som hydrater, det vill säga med vattenmolekyler bundna till sig. Detta vatten leder till att det bildas ett skyddande lager av aluminiumhydroxid på elektroderna, vilket snabbt försämrar batteriets funktion. I denna studie har forskarna tagit fram en enkel kemisk metod där de, genom syrabasreaktioner, avlägsnar vattnet ur salterna och får fram torra, så kallade anhydra former. Elektrolyter baserade på dessa anhydra salter visade sig ge en betydligt högre elektrokemisk aktivitet – det vill säga bättre batteriprestanda – utan att orsaka korrosion eller passivering av elektroderna. Resultaten är viktiga eftersom de visar en möjlig väg mot billigare, mer hållbara och säkrare aluminiumbatterier. Det kan bana väg för batterier som är mindre miljöskadliga än dagens och samtidigt har potential för storskalig energilagring. Forskarna drar slutsatsen att anhydra aluminiumsalter är en nyckel till framtidens icke-korrosiva och effektiva aluminiumbatterier.",
+      "samhallsrelevans": {
+        "score": 8,
+        "motivation": "Batteriteknik är avgörande för energiomställning, elbilar och lagring av förnybar energi. Billigare och säkrare batterier har stor påverkan på samhället, även om lösningen ännu är på forskningsstadiet."
+      },
+      "vetenskaplig_genomslagskraft": {
+        "score": 7,
+        "motivation": "Publicerad i en högrankad kemitidskrift och presenterar ett viktigt tekniskt framsteg, men det är ett steg i utvecklingen snarare än ett fullskaligt genombrott."
+      },
+      "medialt_intresse": {
+        "score": 5,
+        "motivation": "Batterier är centrala för många, men elektrolytkemi är tekniskt och abstrakt. Kan förklaras för allmänheten men saknar direkta, visuella inslag och emotionell koppling."
+      },
+      "aktualitet": {
+        "score": 8,
+        "motivation": "Energikris, hållbarhet och elektrifiering är ständigt aktuella frågor, särskilt med fokus på alternativen till litiumjonbatterier."
+      },
+      "overraskningsfaktor": {
+        "score": 6,
+        "motivation": "Resultatet är oväntat i bemärkelsen att en enkel kemisk process kan lösa ett gammalt problem, men inte en sensation i breda medier."
+      },
+      "malgruppsbredd": {
+        "score": 6,
+        "motivation": "Intressant för teknikintresserade, miljöengagerade och energisektorn globalt, men mindre relevant för dem utan intresse för teknik eller miljöfrågor."
+      },
+      "total_score": 40,
+      "priority": "high",
+      "recommendation": "Medel prioritet – Viktig forskning med stor samhälls- och framtidsrelevans, men kräver pedagogisk paketering för att nå bredare publik."
+    },
+    {
+      "id": "10.1080_09613218.2025.2478063",
+      "title": "Design for Structural Adaptation: economic feasibility of an implementation for Swedish timber buildings",
+      "doi": "10.1080/09613218.2025.2478063",
+      "journal": "Building Research & Information",
+      "summary": "Denna studie undersöker om det är ekonomiskt försvarbart att bygga svenska flerbostadshus i trä (CLT) så att de enkelt kan anpassas och ombyggas istället för att behöva rivas och ersättas vid förändrade behov eller skador. Forskarna jämförde två scenarier: ett traditionellt hus som rivs och ersätts vid strukturell föråldring, och ett hus som från början är byggt för att vara enkelt att anpassa (Design for Structural Adaptation, DfSA). Med hjälp av en kostnads-nyttoanalys över 100 år undersöktes hur ofta strukturell anpassning måste behövas för att DfSA ska löna sig ekonomiskt. En känslighetsanalys visade att den högsta avgörande faktorn är den extra investeringskostnaden för att göra huset anpassningsbart redan från start. Om denna kostnad hålls låg, kan DfSA bli lönsamt även om anpassningar sällan behövs. Om kostnaden är hög, måste anpassningar ske ofta för att investeringen ska löna sig. Övriga faktorer, som husets storlek eller rivningskostnad, spelade mindre roll. Studien lyfter att tekniska lösningar för anpassningsbara trähus måste fokusera på låga startkostnader för att vara attraktiva för fastighetsägare. Resultaten kan vägleda framtida byggnormer och statliga incitament för hållbar och cirkulär byggsektor.",
+      "samhallsrelevans": {
+        "score": 8,
+        "motivation": "Frågan om hållbart och cirkulärt byggande är högaktuell, särskilt med tanke på klimatmål, resursbrist och urbanisering. Resultaten kan påverka byggnormer och framtida stadsutveckling."
+      },
+      "vetenskaplig_genomslagskraft": {
+        "score": 7,
+        "motivation": "Publicerad i en högrankad internationell tidskrift inom byggforskning. Studien adresserar ett växande fält men utgör inget direkt paradigmskifte."
+      },
+      "medialt_intresse": {
+        "score": 5,
+        "motivation": "Svårt att förklara detaljerna för allmänheten och få in \"mänskliga\" vinklar, men träbyggande och klimatsmarta bostäder är populära teman i vissa medier."
+      },
+      "aktualitet": {
+        "score": 8,
+        "motivation": "Kopplar väl till aktuella debatter om cirkulär ekonomi, klimatpolitik och byggbranschens miljöavtryck. Passar in i både politiska och branschspecifika diskussioner."
+      },
+      "overraskningsfaktor": {
+        "score": 4,
+        "motivation": "Resultaten är logiskt följdriktiga snarare än sensationella; ingen tydlig \"wow-faktor\", men ändå några nyanser kring investeringskostnadernas betydelse."
+      },
+      "malgruppsbredd": {
+        "score": 6,
+        "motivation": "Främst intressant för beslutsfattare, bygg- och fastighetsbranschen samt miljöintresserad allmänhet, men har viss internationell relevans."
+      },
+      "total_score": 38,
+      "priority": "medium",
+      "recommendation": "Medel prioritet – Artikeln är viktig inom hållbarhets- och byggbranschen samt för policyutveckling, men saknar bred folklig och medial genomslagskraft. Kan lyftas mot rätt målgrupper och vid relevanta samhällsdebatter."
+    },
+    {
+      "id": "10.1080_01446193.2024.2418023",
+      "title": "Talking about strategy: the role of epic plot structures in international contracting",
+      "doi": "10.1080/01446193.2024.2418023",
+      "journal": "Construction Management and Economics",
+      "summary": "Denna studie undersöker hur chefer i turkiska internationella byggföretag använder berättelser för att förklara och driva sina strategier, särskilt i osäkra och riskfyllda marknader. Forskarna använde sig av berättande intervjuer med trettio erfarna chefer och analyserade både innehållet och strukturen i deras berättelser. Istället för att bara fokusera på siffror och kalkyler, visar studien att chefer ofta berättar historier där de själva och företagen framställs som hjältar i ett episkt äventyr – där mod, risktagande och innovation står i centrum. Andra aktörer, som staten, kunder och konkurrenter, får roller som hjälpare eller motståndare. Resultatet visar att dessa berättelser inte bara stärker chefens och företagets identitet, utan även påverkar hur strategier utformas och kommuniceras, både inom företaget och i branschen. Studien lyfter fram hur viktigt det är att förstå och använda berättelser som ett verktyg för att skapa mening och riktning, särskilt i branscher och länder där framtiden är oviss. Kunskapen kan hjälpa ledare att bli mer övertygande och anpassningsbara när de navigerar i komplexa miljöer.",
+      "samhallsrelevans": {
+        "score": 5,
+        "motivation": "Intressant för chefer, ledarskapsutveckling och organisationer, men svag direkt koppling till vardagslivet eller bredare samhällsproblem."
+      },
+      "vetenskaplig_genomslagskraft": {
+        "score": 6,
+        "motivation": "Publicerad i en välrenommerad facktidskrift inom sitt område och bidrar med nytt perspektiv, men är nischad till bygg- och managementforskning."
+      },
+      "medialt_intresse": {
+        "score": 4,
+        "motivation": "Möjligt att förenkla till “chefer tänker i hjältar och sagor”, men kräver förklaring och saknar starka visuella eller emotionella inslag."
+      },
+      "aktualitet": {
+        "score": 5,
+        "motivation": "Ledarskap och strategisk kommunikation är ständigt relevanta, men ingen uppenbar koppling till aktuella händelser eller debatter."
+      },
+      "overraskningsfaktor": {
+        "score": 6,
+        "motivation": "Överraskande insikt att chefer ser sig som hjältar i episka berättelser snarare än kalkylerande strateger."
+      },
+      "malgruppsbredd": {
+        "score": 4,
+        "motivation": "Mest relevant för chefer, organisationskonsulter, managementstudenter och de med intresse för narrativ forskning; mindre för bred allmänhet."
+      },
+      "total_score": 30,
+      "priority": "medium",
+      "recommendation": "Medel prioritet – Intressant och nytänkande för ledarskap och organisationskommunikation, men har begränsad samhällsbredd och kräver viss pedagogisk insats för att nå utanför fackområdet."
+    },
+    {
+      "id": "10.1112_jlms.70127",
+      "title": "Title not found",
+      "doi": "10.1112/jlms.70127",
+      "journal": "None",
+      "summary": "Den artikeltext som tillhandahållits innehåller ingen vetenskaplig studie eller forskningsresultat att analysera. Istället är det en parkeringssida för domänen 101112.com, där huvudinnehållet består av information om att domänen är registrerad hos GoDaddy samt information om cookies och sekretesspolicy. Det finns inga uppgifter om någon genomförd vetenskaplig metod, inga resultat, diskussion eller slutsatser. Det betyder att det inte finns något forskningsframsteg att sammanfatta eller nyhetsvärdera för allmänheten. För att kunna skapa en populärvetenskaplig sammanfattning krävs en faktisk vetenskaplig artikel med beskrivning av metod, resultat, diskussion och slutsatser. I detta fall går det tyvärr inte att presentera någon vetenskaplig sammanfattning eller dra några slutsatser om forskningens betydelse.",
+      "samhallsrelevans": {
+        "score": 1,
+        "motivation": "Ingen samhällspåverkan eller praktisk tillämpning eftersom det inte rör forskning eller samhällsfrågor."
+      },
+      "vetenskaplig_genomslagskraft": {
+        "score": 1,
+        "motivation": "Ingen vetenskaplig publicering eller resultat, inga forskningsframsteg att rapportera."
+      },
+      "medialt_intresse": {
+        "score": 1,
+        "motivation": "Saknar intressant innehåll för media; ingen berättelse eller visuellt material."
+      },
+      "aktualitet": {
+        "score": 1,
+        "motivation": "Ingen koppling till aktuella frågor eller händelser; det är endast en domänparkeringssida."
+      },
+      "overraskningsfaktor": {
+        "score": 1,
+        "motivation": "Inget oväntat eller utmanande; helt förväntat och ointressant."
+      },
+      "malgruppsbredd": {
+        "score": 1,
+        "motivation": "Ej relevant för någon bred eller smal målgrupp utanför domänägare."
+      },
+      "total_score": 6,
+      "priority": "low",
+      "recommendation": "Låg prioritet - Innehållet saknar helt nyhetsvärde och relevans för kommunikation om forskning."
+    }
+  ],
+  "statistics": {
+    "highPriority": 1,
+    "mediumPriority": 2,
+    "lowPriority": 1,
+    "averageScore": 28.5,
+    "scoreDistribution": {
+      "0-10": 1,
+      "10-20": 0,
+      "20-30": 0,
+      "30-40": 2,
+      "40-50": 1,
+      "50-60": 0
+    }
+  }
+}
